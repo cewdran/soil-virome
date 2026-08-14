@@ -1,0 +1,16 @@
+name: soilviromes
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - bbmap=39.81
+  - fastqc=0.11.9
+  - seqkit=2.10.1
+  - pyrodigal-gv=0.3.2
+  - spades=4.3.0
+  - vcontact3
+  - pip
+  - pip:
+      - vclust

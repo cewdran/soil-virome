@@ -1,0 +1,25 @@
+group	replicate	sample_stem	study_source
+Bulk	1	Bulk_1	unplanted bulk soil
+Bulk	2	Bulk_2	unplanted bulk soil
+Calliandra	1	Calliandra_1	Calliandra eriophylla root-associated soil
+Calliandra	2	Calliandra_2	Calliandra eriophylla root-associated soil
+Calliandra	3	Calliandra_3	Calliandra eriophylla root-associated soil
+Calliandra	4	Calliandra_4	Calliandra eriophylla root-associated soil
+Eremophila	1	Eremophila_1	Eremophila maculata root-associated soil
+Eremophila	2	Eremophila_2	Eremophila maculata root-associated soil
+Eremophila	3	Eremophila_3	Eremophila maculata root-associated soil
+Eremophila	4	Eremophila_4	Eremophila maculata root-associated soil
+Hesperaloe	1	Hesperaloe_1	Hesperaloe parviflora root-associated soil
+Hesperaloe	2	Hesperaloe_2	Hesperaloe parviflora root-associated soil
+Hesperaloe	3	Hesperaloe_3	Hesperaloe parviflora root-associated soil
+Hesperaloe	4	Hesperaloe_4	Hesperaloe parviflora root-associated soil
+PageSprings	1	PageSprings_1	Vitis vinifera root-associated soil
+PageSprings	2	PageSprings_2	Vitis vinifera root-associated soil
+PageSprings	3	PageSprings_3	Vitis vinifera root-associated soil
+PositiveControl	1	PositiveControl_1	virus-spiked bulk soil
+PositiveControl	2	PositiveControl_2	virus-spiked bulk soil
+PositiveControl	3	PositiveControl_3	virus-spiked bulk soil
+PositiveControl	4	PositiveControl_4	virus-spiked bulk soil
+Whipstone	1	Whipstone_1	Rubus fruticosus root-associated soil
+Whipstone	2	Whipstone_2	Rubus fruticosus root-associated soil
+Whipstone	3	Whipstone_3	Rubus fruticosus root-associated soil
