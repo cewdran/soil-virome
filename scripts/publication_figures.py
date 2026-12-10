@@ -49,7 +49,7 @@ def references(data, output):
     records = read(data / "Table_S12_Reference_comparisons.tsv")
     control = { (r["assembly"], int(r["min_identity_pct"])):float(r["reference_breadth_pct"])
                 for r in records if r["sample"] == "Post-enrichment control" }
-    fig, (ax, locus, field) = plt.subplots(3,1,figsize=(7.6,7.2),gridspec_kw={"height_ratios":[2,1.05,1.05]})
+    fig, (ax, locus, field) = plt.subplots(3,1,figsize=(8.2,7.55),gridspec_kw={"height_ratios":[2,1.05,1.75]})
     methods = ["PenguiN","MEGAHIT","metaSPAdes","metaviralSPAdes"]
     for j, (cut,color) in enumerate([(90,"#315c81"),(95,"#c17835")]):
         values=[control[m,cut] for m in methods]
@@ -75,15 +75,29 @@ def references(data, output):
     locus.set(xlim=(0,3700),ylim=(1.5,-.5),yticks=[],xticks=[1,1000,2000,2751],xlabel="Reference coordinate (nt)")
     locus.set_title("(b) Individual control contigs with greatest reference breadth",loc="left",fontsize=11)
     locus.spines[["right","top","left"]].set_visible(False)
-    field.axis("off")
-    field.set_title("(c) Matches identified in the environmental SPAdes assemblies",loc="left",fontsize=11)
-    table_rows=[[r["sample"],r["query_length_nt"],r["match_type"],r["reference"],f'{int(r["reference_length"]):,} {r["reference_unit"]}'] for r in records if r["sample"]!="Post-enrichment control"]
-    t=field.table(cellText=table_rows,colLabels=["Soil group","Query (nt)","Search","Reference","Ref. length"],cellLoc="left",colLoc="left",bbox=[0,.10,1,.82])
-    t.auto_set_font_size(False);t.set_fontsize(8)
-    for (r,c),cell in t.get_celld().items():
-        cell.set_linewidth(.3);cell.set_edgecolor("#c2cbd0")
-        if r==0:cell.set_facecolor("#e2eaf0");cell.get_text().set_weight("bold")
-    fig.subplots_adjust(left=.17,right=.98,hspace=1.0,bottom=.05)
+    selected = [row for row in records if row["figure_3c"] == "yes"]
+    ranges = read(data / "Table_S12e_Environmental_intervals.tsv")
+    labels = []
+    for y, row in enumerate(selected):
+        ident = row["query"]
+        length = int(row["reference_length"])
+        unit = row["reference_unit"]
+        segments = [r for r in ranges if r["query"] == ident and r["reference"] == row["reference"]]
+        color = "#28756b" if unit == "nt" else "#894a73"
+        field.hlines(y, 0, 100, color="#d9dfe4", linewidth=5)
+        for interval in segments:
+            begin = 100 * (int(interval["reference_begin"]) - 1) / length
+            end = 100 * int(interval["reference_end"]) / length
+            field.hlines(y, begin, end, color=color, linewidth=6)
+        breadth = float(row["reference_breadth_pct"])
+        field.text(102, y, f'{breadth:.2f}%   {row["reference"]} ({unit})', va="center", fontsize=8)
+        labels.append(f'{row["sample"]} · {ident.split("_")[1]}')
+    field.set(yticks=range(len(labels)), yticklabels=labels, ylim=(len(labels)-0.5,-0.5),
+              xlim=(0,151), xticks=[0,25,50,75,100], xlabel="Position along each reference (%)")
+    field.tick_params(axis="y", labelsize=8, length=0)
+    field.set_title("(c) Environmental contigs aligned to nucleotide and protein references",loc="left",fontsize=11)
+    field.spines[["right","top","left"]].set_visible(False)
+    fig.subplots_adjust(left=.18,right=.99,hspace=.93,bottom=.075)
     save(fig,output,"Figure_3_Reference_comparisons")
 
 if __name__ == "__main__":

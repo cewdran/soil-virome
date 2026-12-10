@@ -1,6 +1,6 @@
 # Software and parameter provenance
 
-This record distinguishes details explicitly present in the supplied scripts from details that still require recovery from the original environments or logs.
+This record describes the complementary SPAdes analysis. Environmental PenguiN software versions are listed in the main README.
 
 | Component | Version/database | Status | Recorded use |
 | --- | --- | --- | --- |
@@ -12,7 +12,9 @@ This record distinguishes details explicitly present in the supplied scripts fro
 | vConTACT3 database | Release 232; retrieved June 2026 | Explicit command-line parameter plus retrieval record | Separate eukaryotic and prokaryotic domains |
 | pyrodigal_gv | 0.3.2 | Confirmed from analysis record | Gene prediction through `--pyrodigal-gv` |
 | Cytoscape | 3.10.4 | Confirmed from analysis record | Network visualization and filtering of `.cyjs` exports |
-| NCBI BLAST engine | 2.17.0; searches run June 2026 | Confirmed from NCBI web record | BLASTN default MegaBLAST and Discontiguous MegaBLAST; BLASTX default settings |
+| NCBI BLAST web engine | 2.17.0; searches run June 2026 | Confirmed from NCBI web record | BLASTN default MegaBLAST and Discontiguous MegaBLAST; BLASTX default settings |
+
+The local environmental reference comparisons used BLAST+ 2.16.0. SHA-256 hashes for the corresponding FASTA files are provided in REFERENCE_INPUTS.tsv.
 
 ## Recorded BBDuk parameters
 

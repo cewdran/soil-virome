@@ -1,24 +1,47 @@
-assembly	sample	query	query_length_nt	match_type	reference	reference_length	reference_unit	min_identity_pct	aligned_reference_positions	reference_breadth_pct	measurement
-PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	2556	92.9117	Union across contigs; alignment length ≥50 nt
-PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	2556	92.9117	Union across contigs; alignment length ≥50 nt
-PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	1116	40.5671	Union across contigs; alignment length ≥50 nt
-PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
-PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
-MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	2551	92.7299	Union across contigs; alignment length ≥50 nt
-MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	2551	92.7299	Union across contigs; alignment length ≥50 nt
-MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	339	12.3228	Union across contigs; alignment length ≥50 nt
-MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
-MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	2551	92.7299	Union across contigs; alignment length ≥50 nt
-metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	1963	71.3559	Union across contigs; alignment length ≥50 nt
-metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
-metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
-Original co-assembly	Bulk	Two approximately 3.4-kb contigs	approx. 3400 each	BLASTN	KY487799.1	2122	nt	NA	NA	NA	Match identified; aligned intervals unavailable
-Original co-assembly	Eremophila	250-nt contig	250	BLASTN	MH939450.1	2120	nt	NA	NA	NA	Match identified; aligned intervals unavailable
-Original co-assembly	Eremophila	780-nt contig	780	BLASTX	AUM61932.1	336	aa	NA	NA	NA	Protein match; nucleotide genome breadth inapplicable
+assembly	sample	query	query_length_nt	match_type	reference	reference_length	reference_unit	min_identity_pct	aligned_reference_positions	reference_breadth_pct	measurement	figure_3c
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	80	2556	92.9117	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	90	2556	92.9117	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	95	1116	40.5671	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	99	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	100	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	80	2551	92.7299	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	90	2551	92.7299	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	95	339	12.3228	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	99	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	100	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	80	2551	92.7299	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	90	1963	71.3559	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	95	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	99	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	100	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	80	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	90	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	95	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	99	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	NC_004607.1	2751	nt	100	0	0.0000	Union across contigs at the stated identity and alignment length ≥50 nt	NA
+Merged SPAdes	Bulk	NODE_27_length_3488_cov_94.970842_cutoff_0_type_circular	3488	BLASTN	KY487799.1	2122	nt	NA	199	9.3779	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	yes
+Merged SPAdes	Bulk	NODE_77_length_3416_cov_413.771199	3416	BLASTN	KY487799.1	2122	nt	NA	199	9.3779	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	yes
+Merged SPAdes	Bulk	NODE_510_length_1074_cov_19.561335	1074	BLASTN	KY487799.1	2122	nt	NA	25	1.1781	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Bulk	NODE_109_length_2637_cov_77.216112	2637	BLASTN	KY487799.1	2122	nt	NA	24	1.1310	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Bulk	NODE_33_length_2709_cov_18.152982_cutoff_0_type_circular	2709	BLASTN	KY487799.1	2122	nt	NA	24	1.1310	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_6_length_2212_cov_9420.329496_cutoff_0_type_circular	2212	BLASTN	MH939450.1	2120	nt	NA	1096	51.6981	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	yes
+Merged SPAdes	Eremophila	NODE_33_length_2141_cov_41355.731064	2141	BLASTN	MH939450.1	2120	nt	NA	1097	51.7453	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_482_length_452_cov_15.289673	452	BLASTN	MH939450.1	2120	nt	NA	450	21.2264	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_125_length_1216_cov_14.474591	1216	BLASTN	MH939450.1	2120	nt	NA	597	28.1604	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_43_length_1788_cov_112.065782	1788	BLASTN	MH939450.1	2120	nt	NA	591	27.8774	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_1672_length_211_cov_1.217949	211	BLASTN	MH939450.1	2120	nt	NA	49	2.3113	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_331_length_707_cov_4.542945	707	BLASTN	MH939450.1	2120	nt	NA	35	1.6509	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_354_length_648_cov_7.878583	648	BLASTN	MH939450.1	2120	nt	NA	74	3.4906	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_544_length_398_cov_12.154519	398	BLASTN	MH939450.1	2120	nt	NA	23	1.0849	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_305_length_784_cov_4.680384	784	BLASTX	AUM61932.1	336	aa	NA	227	67.5595	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	yes
+Merged SPAdes	Eremophila	NODE_213_length_932_cov_5.915621	932	BLASTX	AUM61932.1	336	aa	NA	212	63.0952	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_1498_length_225_cov_7.264706	225	BLASTX	AUM61932.1	336	aa	NA	59	17.5595	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_968_length_270_cov_0.883721	270	BLASTX	AUM61932.1	336	aa	NA	83	24.7024	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_1550_length_221_cov_4.578313	221	BLASTX	AUM61932.1	336	aa	NA	72	21.4286	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_1195_length_251_cov_8.239796	251	BLASTX	AUM61932.1	336	aa	NA	61	18.1548	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_102_length_1284_cov_9.645240	1284	BLASTX	AUM61932.1	336	aa	NA	191	56.8452	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_718_length_311_cov_1.855469	311	BLASTX	AUM61932.1	336	aa	NA	86	25.5952	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_372_length_623_cov_13.213028	623	BLASTX	AUM61932.1	336	aa	NA	78	23.2143	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_1538_length_222_cov_1.706587	222	BLASTX	AUM61932.1	336	aa	NA	37	11.0119	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_597_length_366_cov_1.151125	366	BLASTX	AUM61932.1	336	aa	NA	53	15.7738	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no
+Merged SPAdes	Eremophila	NODE_562_length_384_cov_1.443769	384	BLASTX	AUM61932.1	336	aa	NA	39	11.6071	Distinct reference positions paired with query residues across HSPs with E ≤ 1e-5	no

@@ -19,6 +19,7 @@ groups=defaultdict(set);hsps=[]
 with args.alignments.open() as stream:
  for row in csv.reader(stream,delimiter='\t'):
   q,s,ident,l,qs,qe,ss,se,qalign,salign=row
+  if s != "NC_004607.1":raise ValueError("Unexpected control reference: "+s)
   ident=float(ident);l,qs,qe,ss,se=map(int,[l,qs,qe,ss,se]);assert len(qalign)==len(salign)==l
   ref=ss;step=1 if ss<=se else -1;covered=set()
   for a,b in zip(qalign,salign):
@@ -26,10 +27,10 @@ with args.alignments.open() as stream:
     if a!='-':covered.add(ref)
     ref+=step
   assert ref==se+step
-  hsps.append((q,q.split('__')[0],ident,l,qs,qe,ss,se,len(covered)))
+  hsps.append((q,q.split('__')[0],ident,l,qs,qe,ss,se,len(covered),s))
   for thresh in (80,90,95,99,100):
    if ident>=thresh and l>=50:groups[q,thresh].update(covered)
-write('Table_S12b_Control_alignments.tsv','query assembler identity_pct alignment_columns query_start query_end reference_start reference_end paired_reference_positions',hsps)
+write('Table_S12b_Control_alignments.tsv','query assembler identity_pct alignment_columns query_start query_end reference_start reference_end paired_reference_positions reference',hsps)
 rows=[]
 for (q,cut),pts in sorted(groups.items()):
  for _,grp in groupby(enumerate(sorted(pts)),lambda x:x[1]-x[0]):
