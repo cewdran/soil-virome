@@ -26,6 +26,9 @@ VCONTACT_DIR="${OUTPUT_DIR}/vcontact3"
 mkdir -p "${MERGED_DIR}" "${VCONTACT_DIR}"
 mapfile -t groups < <(awk -F '\t' 'NR > 1 {if (!seen[$1]++) print $1}' "${MANIFEST}")
 
+exports=(cytoscape)
+if [[ "$(vcontact3 run --help)" == *profiles* ]]; then exports+=(profiles); fi
+
 for group in "${groups[@]}"; do
     viral_contigs="${ASSEMBLY_DIR}/${group}_viral/contigs.fasta"
     meta_contigs="${ASSEMBLY_DIR}/${group}_meta/contigs.fasta"
@@ -40,17 +43,15 @@ for group in "${groups[@]}"; do
 
     for domain in eukaryotes prokaryotes; do
         vcontact3 run \
-            --force-overwrite \
             --max-iterations 50 \
             --pyrodigal-gv \
             --nucleotide "${combined}" \
-            --force \
             --output "${VCONTACT_DIR}/${group}_${domain}" \
             --db-path "${DB_PATH}" \
             --db-version "${DB_VERSION}" \
-            --exports cytoscape ani profiles \
-            -r family genus \
+            --exports "${exports[@]}" \
+            --target-rank family genus \
             --db-domain "${domain}" \
-            -t "${THREADS}"
+            --threads "${THREADS}"
     done
 done

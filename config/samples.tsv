@@ -16,10 +16,10 @@ Hesperaloe	4	Hesperaloe_4	Hesperaloe parviflora root-associated soil
 PageSprings	1	PageSprings_1	Vitis vinifera root-associated soil
 PageSprings	2	PageSprings_2	Vitis vinifera root-associated soil
 PageSprings	3	PageSprings_3	Vitis vinifera root-associated soil
-PositiveControl	1	PositiveControl_1	virus-spiked bulk soil
-PositiveControl	2	PositiveControl_2	virus-spiked bulk soil
-PositiveControl	3	PositiveControl_3	virus-spiked bulk soil
-PositiveControl	4	PositiveControl_4	virus-spiked bulk soil
+PositiveControl	1	PositiveControl_1	post-enrichment mixture of bulk-soil and infected-leaf enrichment products
+PositiveControl	2	PositiveControl_2	post-enrichment mixture of bulk-soil and infected-leaf enrichment products
+PositiveControl	3	PositiveControl_3	post-enrichment mixture of bulk-soil and infected-leaf enrichment products
+PositiveControl	4	PositiveControl_4	post-enrichment mixture of bulk-soil and infected-leaf enrichment products
 Whipstone	1	Whipstone_1	Rubus fruticosus root-associated soil
 Whipstone	2	Whipstone_2	Rubus fruticosus root-associated soil
 Whipstone	3	Whipstone_3	Rubus fruticosus root-associated soil

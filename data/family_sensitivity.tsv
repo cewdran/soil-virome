@@ -1,0 +1,50 @@
+group	family	exact_count	near_count	difference	retained_lost_label	retained_gained_label
+Bulk	Adamaviridae	1	1	0	0	0
+Bulk	Genomoviridae	100	99	-1	0	0
+Bulk	Microviridae	185	180	-5	0	0
+Bulk	Multiple realm labels	2	2	0	0	0
+Bulk	No assigned realm	1055	1022	-33	4	3
+Bulk	Paulinoviridae	3	3	0	0	0
+Bulk	Unresolved family	1348	1322	-26	3	4
+Calliandra	Adamaviridae	2	2	0	0	0
+Calliandra	Circoviridae	3	3	0	0	0
+Calliandra	Genomoviridae	105	101	-4	0	0
+Calliandra	Geplanaviridae	3	3	0	0	0
+Calliandra	Inoviridae	3	3	0	0	0
+Calliandra	Mahapunaviridae	2	2	0	0	0
+Calliandra	Microviridae	74	71	-3	0	0
+Calliandra	Multiple realm labels	8	8	0	0	0
+Calliandra	No assigned realm	1177	1106	-71	36	24
+Calliandra	Paulinoviridae	1	1	0	0	0
+Calliandra	Smacoviridae	1	1	0	0	0
+Calliandra	Unresolved family	1801	1763	-38	24	36
+Eremophila	Genomoviridae	16	16	0	0	0
+Eremophila	Microviridae	10	10	0	0	0
+Eremophila	No assigned realm	392	377	-15	0	0
+Eremophila	Paulinoviridae	1	1	0	0	0
+Eremophila	Unresolved family	586	577	-9	0	0
+Hesperaloe	Genomoviridae	7	7	0	0	0
+Hesperaloe	Microviridae	3	3	0	0	0
+Hesperaloe	No assigned realm	875	801	-74	0	0
+Hesperaloe	Paulinoviridae	2	2	0	0	0
+Hesperaloe	Unresolved family	304	301	-3	0	0
+PageSprings	Adamaviridae	1	1	0	0	0
+PageSprings	Genomoviridae	509	502	-7	1	1
+PageSprings	Inoviridae	1	1	0	0	0
+PageSprings	Microviridae	7	7	0	0	0
+PageSprings	Multiple family labels	2	2	0	0	0
+PageSprings	No assigned realm	441	422	-19	9	0
+PageSprings	Paulinoviridae	4	4	0	0	0
+PageSprings	Unresolved family	569	568	-1	1	10
+Whipstone	Adamaviridae	1	1	0	0	0
+Whipstone	Circoviridae	50	37	-13	12	0
+Whipstone	Conflicting assignments	12	13	1	4	5
+Whipstone	Geminiviridae	4	4	0	0	0
+Whipstone	Genomoviridae	1630	1603	-27	15	7
+Whipstone	Kanorauviridae	3	3	0	0	0
+Whipstone	Mahapunaviridae	1	1	0	0	0
+Whipstone	Microviridae	1462	1465	3	26	54
+Whipstone	Multiple realm labels	1	1	0	0	0
+Whipstone	No assigned realm	1199	1138	-61	7	23
+Whipstone	Paulinoviridae	2	2	0	0	0
+Whipstone	Unresolved family	2631	2529	-102	83	58

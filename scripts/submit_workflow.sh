@@ -18,7 +18,7 @@ trim_job=$(sbatch --parsable \
 
 assembly_job=$(sbatch --parsable --dependency="afterok:${trim_job}" \
     "${SCRIPT_DIR}/02_coassemble.slurm" \
-    "${OUTPUT_ROOT}/adapter_trimmed" "${OUTPUT_ROOT}" "${MANIFEST}")
+    "${OUTPUT_ROOT}/adapter_trimmed" "${OUTPUT_ROOT}" "${MANIFEST}" "${SCRIPT_DIR}/make_spades_dataset.py")
 
 vcontact_job=$(sbatch --parsable --dependency="afterok:${assembly_job}" \
     "${SCRIPT_DIR}/03_vcontact3.slurm" \

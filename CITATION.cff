@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this workflow, please cite the repository and the associated manuscript."
 title: "Computational workflow for Characterizing Rhizosphere Viromes in Semi-Arid Agriculture"
 type: software
-version: 0.1.0
-date-released: 2026-08-12
+version: 0.2.0
+date-released: 2026-12-10
 authors:
   - family-names: Maheepala
     given-names: Dinusha C.

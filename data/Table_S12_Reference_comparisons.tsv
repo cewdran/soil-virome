@@ -1,0 +1,24 @@
+assembly	sample	query	query_length_nt	match_type	reference	reference_length	reference_unit	min_identity_pct	aligned_reference_positions	reference_breadth_pct	measurement
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	2556	92.9117	Union across contigs; alignment length ≥50 nt
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	2556	92.9117	Union across contigs; alignment length ≥50 nt
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	1116	40.5671	Union across contigs; alignment length ≥50 nt
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
+PenguiN	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	2551	92.7299	Union across contigs; alignment length ≥50 nt
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	2551	92.7299	Union across contigs; alignment length ≥50 nt
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	339	12.3228	Union across contigs; alignment length ≥50 nt
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
+MEGAHIT	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	2551	92.7299	Union across contigs; alignment length ≥50 nt
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	1963	71.3559	Union across contigs; alignment length ≥50 nt
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	80	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	90	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	95	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	99	0	0.0000	Union across contigs; alignment length ≥50 nt
+metaviralSPAdes	Post-enrichment control	All contigs	NA	BLASTN	Geminivirus reference	2751	nt	100	0	0.0000	Union across contigs; alignment length ≥50 nt
+Original co-assembly	Bulk	Two approximately 3.4-kb contigs	approx. 3400 each	BLASTN	KY487799.1	2122	nt	NA	NA	NA	Match identified; aligned intervals unavailable
+Original co-assembly	Eremophila	250-nt contig	250	BLASTN	MH939450.1	2120	nt	NA	NA	NA	Match identified; aligned intervals unavailable
+Original co-assembly	Eremophila	780-nt contig	780	BLASTX	AUM61932.1	336	aa	NA	NA	NA	Protein match; nucleotide genome breadth inapplicable
