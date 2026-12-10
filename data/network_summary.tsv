@@ -1,0 +1,13 @@
+group	catalog	displayed_edge_set	representatives	realm_qualified_nodes	edges	isolates	named_family_nodes	conflicting_nodes
+Bulk	exact	verified	2694	1637	1132	1240	289	0
+Bulk	near	verified	2629	1605	1042	1227	283	0
+Calliandra	exact	verified	3180	2002	1016	1662	194	0
+Calliandra	near	verified	3064	1957	943	1632	187	0
+Eremophila	exact	verified	1005	613	100	544	27	0
+Eremophila	near	verified	981	604	96	541	27	0
+Hesperaloe	exact	verified	1191	316	77	267	12	0
+Hesperaloe	near	verified	1114	313	58	267	12	0
+PageSprings	exact	verified	1534	1093	733	850	522	0
+PageSprings	near	verified	1507	1085	722	849	515	0
+Whipstone	exact	verified	6996	5796	73564	3783	3153	12
+Whipstone	near	verified	6797	5658	70890	3709	3116	13

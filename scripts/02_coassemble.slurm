@@ -33,7 +33,7 @@ mapfile -t groups < <(awk -F '\t' 'NR > 1 {if (!seen[$1]++) print $1}' "${MANIFE
 
 for group in "${groups[@]}"; do
     dataset="${OUTPUT_DIR}/datasets/${group}.yaml"
-    python "${SCRIPT_DIR}/make_spades_dataset.py" \
+    python "${4:-${SCRIPT_DIR}/make_spades_dataset.py}" \
         --manifest "${MANIFEST}" \
         --group "${group}" \
         --reads-dir "${READS_DIR}" \

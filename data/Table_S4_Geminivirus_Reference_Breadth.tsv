@@ -1,0 +1,5 @@
+assembler	version	pooled_paired_reads_pairs	total_contigs	contigs_at_least_1000_nt	total_contig_nt	geminivirus_reference_length_nt	minimum_alignment_length_nt	covered_reference_positions_at_80pct_identity	reference_breadth_pct_at_80pct_identity	covered_reference_positions_at_90pct_identity	reference_breadth_pct_at_90pct_identity	covered_reference_positions_at_95pct_identity	reference_breadth_pct_at_95pct_identity	covered_reference_positions_at_99pct_identity	reference_breadth_pct_at_99pct_identity	covered_reference_positions_at_100pct_identity	reference_breadth_pct_at_100pct_identity
+PenguiN	5.cf8933-MPI	4968715	4333	4333	8935036	2751	50	2556	92.9117	2556	92.9117	1116	40.5671	0	0.0000	0	0.0000
+MEGAHIT	1.2.9	4968715	3589	778	3046931	2751	50	2551	92.7299	2551	92.7299	339	12.3228	0	0.0000	0	0.0000
+metaSPAdes	4.0.0	4968715	8138	701	3661863	2751	50	2551	92.7299	1963	71.3559	0	0.0000	0	0.0000	0	0.0000
+metaviralSPAdes	4.0.0	4968715	168	168	480269	2751	50	0	0.0000	0	0.0000	0	0.0000	0	0.0000	0	0.0000

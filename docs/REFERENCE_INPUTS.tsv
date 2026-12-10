@@ -1,0 +1,6 @@
+filename	source	sha256
+Bulk.fasta	Merged environmental SPAdes assembly	79b6a4ca3909bdb58750a4d743db60663ea49442f306ea730bee292de5193198
+Eremophila.fasta	Merged environmental SPAdes assembly	e1388486b1aa6ed8a3c9a4010c216d54e9881d2519180502d9fec4edfd564db0
+KY487799.1.fasta	https://www.ncbi.nlm.nih.gov/nuccore/KY487799.1	455195d23c23c7bc6d6e0ad9359ea5883a823354f25c2924fd68a944aa93d623
+MH939450.1.fasta	https://www.ncbi.nlm.nih.gov/nuccore/MH939450.1	059e4e3fcb0422b94964f5098d6cd25889e64b26da0bc57a1c0aa2d52a6ac57c
+AUM61932.1.fasta	https://www.ncbi.nlm.nih.gov/protein/AUM61932.1	8b81a9f0487e43044a2d47e1bed73574d3cf43c63ecc68b70d6796cdaf5e13ca

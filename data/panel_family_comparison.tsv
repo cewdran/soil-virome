@@ -1,0 +1,99 @@
+group	catalog	family	representatives	s3_status
+Bulk	exact	Adamaviridae	1	No exact family-name match in Table S3
+Bulk	exact	Genomoviridae	100	Listed with probes
+Bulk	exact	Microviridae	185	No exact family-name match in Table S3
+Bulk	exact	Multiple realm labels	2	Unresolved
+Bulk	exact	No assigned realm	1055	Unresolved
+Bulk	exact	Paulinoviridae	3	No exact family-name match in Table S3
+Bulk	exact	Unresolved family	1348	Unresolved
+Bulk	near	Adamaviridae	1	No exact family-name match in Table S3
+Bulk	near	Genomoviridae	99	Listed with probes
+Bulk	near	Microviridae	180	No exact family-name match in Table S3
+Bulk	near	Multiple realm labels	2	Unresolved
+Bulk	near	No assigned realm	1022	Unresolved
+Bulk	near	Paulinoviridae	3	No exact family-name match in Table S3
+Bulk	near	Unresolved family	1322	Unresolved
+Calliandra	exact	Adamaviridae	2	No exact family-name match in Table S3
+Calliandra	exact	Circoviridae	3	Listed with probes
+Calliandra	exact	Genomoviridae	105	Listed with probes
+Calliandra	exact	Geplanaviridae	3	Listed with probes
+Calliandra	exact	Inoviridae	3	No exact family-name match in Table S3
+Calliandra	exact	Mahapunaviridae	2	Listed with probes
+Calliandra	exact	Microviridae	74	No exact family-name match in Table S3
+Calliandra	exact	Multiple realm labels	8	Unresolved
+Calliandra	exact	No assigned realm	1177	Unresolved
+Calliandra	exact	Paulinoviridae	1	No exact family-name match in Table S3
+Calliandra	exact	Smacoviridae	1	Listed with probes
+Calliandra	exact	Unresolved family	1801	Unresolved
+Calliandra	near	Adamaviridae	2	No exact family-name match in Table S3
+Calliandra	near	Circoviridae	3	Listed with probes
+Calliandra	near	Genomoviridae	101	Listed with probes
+Calliandra	near	Geplanaviridae	3	Listed with probes
+Calliandra	near	Inoviridae	3	No exact family-name match in Table S3
+Calliandra	near	Mahapunaviridae	2	Listed with probes
+Calliandra	near	Microviridae	71	No exact family-name match in Table S3
+Calliandra	near	Multiple realm labels	8	Unresolved
+Calliandra	near	No assigned realm	1106	Unresolved
+Calliandra	near	Paulinoviridae	1	No exact family-name match in Table S3
+Calliandra	near	Smacoviridae	1	Listed with probes
+Calliandra	near	Unresolved family	1763	Unresolved
+Eremophila	exact	Genomoviridae	16	Listed with probes
+Eremophila	exact	Microviridae	10	No exact family-name match in Table S3
+Eremophila	exact	No assigned realm	392	Unresolved
+Eremophila	exact	Paulinoviridae	1	No exact family-name match in Table S3
+Eremophila	exact	Unresolved family	586	Unresolved
+Eremophila	near	Genomoviridae	16	Listed with probes
+Eremophila	near	Microviridae	10	No exact family-name match in Table S3
+Eremophila	near	No assigned realm	377	Unresolved
+Eremophila	near	Paulinoviridae	1	No exact family-name match in Table S3
+Eremophila	near	Unresolved family	577	Unresolved
+Hesperaloe	exact	Genomoviridae	7	Listed with probes
+Hesperaloe	exact	Microviridae	3	No exact family-name match in Table S3
+Hesperaloe	exact	No assigned realm	875	Unresolved
+Hesperaloe	exact	Paulinoviridae	2	No exact family-name match in Table S3
+Hesperaloe	exact	Unresolved family	304	Unresolved
+Hesperaloe	near	Genomoviridae	7	Listed with probes
+Hesperaloe	near	Microviridae	3	No exact family-name match in Table S3
+Hesperaloe	near	No assigned realm	801	Unresolved
+Hesperaloe	near	Paulinoviridae	2	No exact family-name match in Table S3
+Hesperaloe	near	Unresolved family	301	Unresolved
+PageSprings	exact	Adamaviridae	1	No exact family-name match in Table S3
+PageSprings	exact	Genomoviridae	509	Listed with probes
+PageSprings	exact	Inoviridae	1	No exact family-name match in Table S3
+PageSprings	exact	Microviridae	7	No exact family-name match in Table S3
+PageSprings	exact	Multiple family labels	2	Unresolved
+PageSprings	exact	No assigned realm	441	Unresolved
+PageSprings	exact	Paulinoviridae	4	No exact family-name match in Table S3
+PageSprings	exact	Unresolved family	569	Unresolved
+PageSprings	near	Adamaviridae	1	No exact family-name match in Table S3
+PageSprings	near	Genomoviridae	502	Listed with probes
+PageSprings	near	Inoviridae	1	No exact family-name match in Table S3
+PageSprings	near	Microviridae	7	No exact family-name match in Table S3
+PageSprings	near	Multiple family labels	2	Unresolved
+PageSprings	near	No assigned realm	422	Unresolved
+PageSprings	near	Paulinoviridae	4	No exact family-name match in Table S3
+PageSprings	near	Unresolved family	568	Unresolved
+Whipstone	exact	Adamaviridae	1	No exact family-name match in Table S3
+Whipstone	exact	Circoviridae	50	Listed with probes
+Whipstone	exact	Conflicting assignments	12	Unresolved
+Whipstone	exact	Geminiviridae	4	Listed with probes
+Whipstone	exact	Genomoviridae	1630	Listed with probes
+Whipstone	exact	Kanorauviridae	3	Listed with probes
+Whipstone	exact	Mahapunaviridae	1	Listed with probes
+Whipstone	exact	Microviridae	1462	No exact family-name match in Table S3
+Whipstone	exact	Multiple realm labels	1	Unresolved
+Whipstone	exact	No assigned realm	1199	Unresolved
+Whipstone	exact	Paulinoviridae	2	No exact family-name match in Table S3
+Whipstone	exact	Unresolved family	2631	Unresolved
+Whipstone	near	Adamaviridae	1	No exact family-name match in Table S3
+Whipstone	near	Circoviridae	37	Listed with probes
+Whipstone	near	Conflicting assignments	13	Unresolved
+Whipstone	near	Geminiviridae	4	Listed with probes
+Whipstone	near	Genomoviridae	1603	Listed with probes
+Whipstone	near	Kanorauviridae	3	Listed with probes
+Whipstone	near	Mahapunaviridae	1	Listed with probes
+Whipstone	near	Microviridae	1465	No exact family-name match in Table S3
+Whipstone	near	Multiple realm labels	1	Unresolved
+Whipstone	near	No assigned realm	1138	Unresolved
+Whipstone	near	Paulinoviridae	2	No exact family-name match in Table S3
+Whipstone	near	Unresolved family	2529	Unresolved

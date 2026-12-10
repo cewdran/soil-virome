@@ -10,7 +10,7 @@ dependencies:
   - seqkit=2.10.1
   - pyrodigal-gv=0.3.2
   - spades=4.3.0
-  - vcontact3
+  - vcontact3=3.2.4
   - pip
   - pip:
       - vclust

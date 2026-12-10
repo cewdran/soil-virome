@@ -1,0 +1,7 @@
+group	libraries	intact_pairs	input_contigs	input_nt	exact_representatives	exact_nt	near_clusters	exact_duplicates	reduction_exact_to_near	with_covered_base_any_library	without_covered_base	breadth_ge_75pct_any_library
+Bulk	2	3121617	2694	5159200	2694	5159200	2629	0	65	2330	364	620
+Calliandra	4	7694920	3180	4954088	3180	4954088	3064	0	116	2753	427	931
+Eremophila	4	4985385	1005	1347305	1005	1347305	981	0	24	927	78	444
+Hesperaloe	4	1958195	1191	1909974	1191	1909974	1114	0	77	957	234	287
+PageSprings	3	3663536	1534	2372781	1534	2372781	1507	0	27	1429	105	593
+Whipstone	3	30782099	6997	14378104	6996	14376834	6797	1	199	6274	722	2080

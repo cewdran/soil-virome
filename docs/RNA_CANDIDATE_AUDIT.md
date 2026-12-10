@@ -1,4 +1,6 @@
-# RNA-virus-family candidate audit
+# Original assembly RNA-virus-family candidates
+
+This table describes the historical two-assembler analysis. The revised environmental results appear in data/Table_S10_RNA_candidates.tsv.
 
 The combined field and unspiked bulk-soil analysis contained four short contigs assigned to reverse-transcribing RNA-virus families. No named RNA-virus-family assignment occurred in the Bulk, Calliandra, PageSprings, or Whipstone network. The separately plotted PositiveControl network likewise contained no named RNA-virus-family assignment; its unknown/novel category cannot be classified as DNA or RNA from the network label alone.
 
